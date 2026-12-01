@@ -1,6 +1,6 @@
 {
   "name": "newma-trading-dsh",
-  "version": "0.1.0-rc.1",
+  "version": "0.1.0-rc.2",
   "private": true,
   "description": "在 DSH Web 中打开量化研究报告与因子目录。",
   "license": "MIT",
@@ -11,7 +11,8 @@
   "type": "module",
   "files": [
     "src",
-    "cordis.patch.yml"
+    "cordis.patch.yml",
+    "LICENSE"
   ],
   "main": "src/main.js",
   "exports": {
